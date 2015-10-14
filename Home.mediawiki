@@ -4,8 +4,10 @@ This is a project of tools to do analysis on indoor scenes.
 Operating System: Windows <br><br>
 Compiler: Miscrosoft Windows Visual C++ Compiler 10.0(x86) with openmp available <br><br>
 IDE and project file: Qt Creator <br><br>
-Dependency: ([http://pan.baidu.com/s/1i3vYfJ3 IASystem Dependency Download Link])<br> 
+Dependency:  
 Point Cloud Library 1.6 <br>
-OpenCV 2.4.9 (customized compiled) <br><br>
+OpenCV 2.4.9 (customized compiled) <br>
+([http://pan.baidu.com/s/1i3vYfJ3 PCL1.6+OpenCV249])<br>
+Qt
 
 
