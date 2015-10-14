@@ -1,0 +1,10 @@
+==Indoor Analysis System:==
+This is a project of tools to do analysis on indoor scenes.
+===Building Environment===
+Operating System: Windows <br>
+Compiler: Miscrosoft Windows Visual C++ Compiler 10.0(x86) with openmp available <br>
+IDE and project file: Qt Creator <br>
+Dependency: <br> 
+Point Cloud Library 1.6
+OpenCV 2.4.9 (costumized compiled)
+
