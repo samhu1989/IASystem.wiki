@@ -8,6 +8,6 @@ Dependency: <br>
 Point Cloud Library 1.6 <br>
 OpenCV 2.4.9 (customized compiled) <br>
 ([http://pan.baidu.com/s/1i3vYfJ3 PCL1.6+OpenCV249])<br>
-Qt 4.8
-
+Qt 4.8 <br><br>
+Default File Layout of Building Enviroment
 
